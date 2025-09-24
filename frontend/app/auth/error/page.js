@@ -1,6 +1,6 @@
 "use client";
 import { useSearchParams } from "next/navigation";
-import { FaExclamationTriangle, FaHome, FaRefresh } from "react-icons/fa";
+import { FaExclamationTriangle, FaHome, FaRedo } from "react-icons/fa";
 import Link from "next/link";
 
 export default function AuthError() {
@@ -65,7 +65,7 @@ export default function AuthError() {
                 href="/auth/signin"
                 className="w-full flex items-center justify-center gap-2 px-4 py-3 border border-transparent rounded-lg text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-colors font-medium"
               >
-                <FaRefresh className="h-4 w-4" />
+                <FaRedo className="h-4 w-4" />
                 Try Again
               </Link>
               

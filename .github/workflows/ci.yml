@@ -48,6 +48,6 @@ jobs:
           FACEBOOK_CLIENT_SECRET: 'secret'
           NEXT_PUBLIC_API_URL: http://127.0.0.1:8000
         run: |
-          npm ci || npm install
+          npm install
           npm run build --if-present
 
